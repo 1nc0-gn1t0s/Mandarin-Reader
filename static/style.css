@@ -1,0 +1,14 @@
+:root { --good:#2e9e5b; --mid:#e0a800; --bad:#d64545; --bg:#fafafa; --fg:#1d1d1f; }
+@media (prefers-color-scheme: dark) { :root { --bg:#17171a; --fg:#eee; } }
+body { margin:0; background:var(--bg); color:var(--fg); font-family:system-ui,sans-serif; }
+main { max-width:900px; margin:2rem auto; padding:0 1rem; }
+textarea { width:100%; font-size:1.1rem; box-sizing:border-box; }
+.row { display:flex; gap:1rem; align-items:center; margin:.5rem 0; flex-wrap:wrap; }
+#text-box { font-size:2.2rem; line-height:2.2; margin:1.5rem 0; }
+.char { display:inline-flex; flex-direction:column; align-items:center; padding:0 2px; border-radius:6px; transition:background .2s; }
+.py { font-size:.9rem; min-height:1.2em; opacity:.7; }
+.char.good { background:color-mix(in srgb, var(--good) 35%, transparent); }
+.char.mid  { background:color-mix(in srgb, var(--mid) 40%, transparent); }
+.char.bad  { background:color-mix(in srgb, var(--bad) 40%, transparent); }
+canvas { width:100%; background:color-mix(in srgb, var(--fg) 6%, transparent); border-radius:8px; }
+.hint { font-size:.85rem; opacity:.6; }

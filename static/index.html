@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mandarin Reader</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>Mandarin Reader</h1>
+
+    <section class="controls">
+      <textarea id="input" rows="3">今天天气很好，我们一起去公园散步吧。</textarea>
+      <div class="row">
+        <button id="annotate">Показать текст</button>
+        <label>Пиньинь:
+          <select id="mode">
+            <option value="full">полный</option>
+            <option value="tones">только тоны</option>
+            <option value="none">скрыть</option>
+          </select>
+        </label>
+        <button id="mic">🎤 Начать чтение</button>
+        <span id="status"></span>
+      </div>
+    </section>
+
+    <section id="text-box" class="mode-full"></section>
+
+    <section>
+      <canvas id="pitch" width="900" height="200"></canvas>
+      <p class="hint">Высота тона в реальном времени (полутона относительно 100 Гц)</p>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
