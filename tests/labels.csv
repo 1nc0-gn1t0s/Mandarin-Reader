@@ -1,0 +1,25 @@
+file,text,note,pair,kind,error_syllable
+s01_ok.m4a,今天天气真好,correct,s01,ok,3
+s01_bad.m4a,今天天气真好,气 qi4 -> qi2,s01,bad,3
+s02_ok.m4a,我要买苹果,correct,s02,ok,3
+s02_bad.m4a,我要买苹果,苹 ping2 -> ping1,s02,bad,3
+s03_ok.m4a,他在北京工作,correct,s03,ok,5
+s03_bad.m4a,他在北京工作,作 zuo4 -> zuo1,s03,bad,5
+s04_ok.m4a,我们去公园玩,correct,s04,ok,3
+s04_bad.m4a,我们去公园玩,公 gong1 -> gong4,s04,bad,3
+s05_ok.m4a,老师今天很忙,correct,s05,ok,5
+s05_bad.m4a,老师今天很忙,忙 mang2 -> mang4,s05,bad,5
+s06_ok.m4a,他想喝热水,correct,s06,ok,4
+s06_bad.m4a,他想喝热水,水 shui3 -> shui2,s06,bad,4
+s07_ok.m4a,妈妈在做饭,correct,s07,ok,1
+s07_bad.m4a,妈妈在做饭,第二个妈 ma (neutral) -> ma1 full tone,s07,bad,1
+s08_ok.m4a,我昨天买了书,correct,s08,ok,3
+s08_bad.m4a,我昨天买了书,买 mai3 -> mai4,s08,bad,3
+s09_ok.m4a,学校离家不远,correct,s09,ok,3
+s09_bad.m4a,学校离家不远,家 jia1 -> jia2,s09,bad,3
+s10_ok.m4a,周末我们爬山,correct,s10,ok,4
+s10_bad.m4a,周末我们爬山,爬 pa2 -> pa3,s10,bad,4
+old1_ok.m4a,今天,correct,old1,ok,0
+old1_bad.m4a,今天,今 jin1 -> jin2,old1,bad,0
+old2_ok.m4a,我要买书,correct,old2,ok,2
+old2_bad.m4a,我要买书,买 mai3 -> mai4,old2,bad,2
